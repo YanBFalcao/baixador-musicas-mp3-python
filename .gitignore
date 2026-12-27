@@ -1,0 +1,9 @@
+venv/
+build/
+dist/
+recursos/
+__pycache__/
+*.pyc
+*.mp3
+*.zip
+TESTE.md
