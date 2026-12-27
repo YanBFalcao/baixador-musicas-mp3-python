@@ -37,3 +37,4 @@ Aplicação local em formato *portable* para **Windows** que baixa o áudio de u
 * **PyInstaller (`--onedir`, `--noconsole`)** — geração do pacote portable
 
 ## 🖼️ Imagens e Vídeos
+![Interface do Baixador de Músicas em MP3](./BAIXADOR%20DE%20MUSICAS.jpg)
